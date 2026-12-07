@@ -1,0 +1,16 @@
+﻿# Python / uv
+.venv/
+__pycache__/
+*.pyc
+
+# dbt artifacts
+target/
+dbt_packages/
+logs/
+
+# Credenciais e segredos (nunca versionar)
+.env
+*.p8
+*.pem
+profiles.yml
+preset-instructions.md
